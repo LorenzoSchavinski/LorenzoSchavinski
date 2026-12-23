@@ -1,8 +1,8 @@
 <h1>Hi, I'm Lorenzo Souza</h1>
 <p>I'm a software developer from Porto Alegre, Brazil, and a recent Information Systems graduate from PUCRS. I like building things people can actually use, from Windows apps to mobile apps and the servers behind them.</p>
 <p>
-<a href="https://www.linkedin.com/in/lorenzo-souza-04638a244/"><img src="assets/linkedin.svg" height="34" alt="LinkedIn"></a>
-<a href="mailto:lorenzoeulalio@gmail.com"><img src="assets/email.svg" height="34" alt="Email me"></a>
+<img src="assets/linkedin.svg" width="16" height="16" align="center" alt=""> <a href="https://www.linkedin.com/in/lorenzo-souza-04638a244/">LinkedIn</a> &nbsp;&nbsp;&nbsp;
+<img src="assets/email.svg" width="16" height="16" align="center" alt=""> <a href="mailto:lorenzoeulalio@gmail.com">lorenzoeulalio@gmail.com</a>
 </p>
 <h2>Projects</h2>
 <table>
@@ -20,14 +20,6 @@
 <p>A music app you talk to. It checks every AI suggestion against real music catalogs, so it doesn't recommend made-up songs. My graduation thesis.</p>
 <p><b>In testing, all 285 recommended songs were found in real catalogs</b></p>
 <p><code>Python</code> <code>FastAPI</code> <code>Flutter</code></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<h3><a href="https://github.com/LorenzoSchavinski/reliable-udp">reliable-udp</a></h3>
-<a href="https://github.com/LorenzoSchavinski/reliable-udp"><img src="assets/reliable-udp.svg" width="100%" alt="Packet 2 is lost. The receiver keeps packets 3 and 4, and the sender sends only packet 2 again."></a>
-<p>File transfer that survives lost, damaged and out-of-order packets. I built three ways to recover and compared them between two real computers.</p>
-<p><code>Python</code> <code>Networking</code></p>
 </td>
 </tr>
 </table>
