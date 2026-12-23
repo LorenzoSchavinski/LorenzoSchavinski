@@ -1,5 +1,6 @@
 <h1>Hi, I'm Lorenzo Souza</h1>
-<p>I'm a software developer from Porto Alegre, Brazil, and a recent Information Systems graduate from PUCRS. I like building things people can actually use, from Windows apps to mobile apps and the servers behind them.</p>
+<p>English | <a href="https://github.com/LorenzoSchavinski/LorenzoSchavinski/blob/main/README.pt.md">Português</a></p>
+<p>I'm a software developer from Porto Alegre, Brazil, and a recent Information Systems graduate from PUCRS. I like building things people can actually use: AI-powered apps, computer vision systems and the servers behind them.</p>
 <p>
 <img src="assets/icon-linkedin.svg" width="16" height="16" align="center" alt=""> <a href="https://www.linkedin.com/in/lorenzo-souza-04638a244/">LinkedIn</a> &nbsp;&nbsp;&nbsp;
 <img src="assets/icon-email.svg" width="16" height="16" align="center" alt=""> <a href="mailto:lorenzoeulalio@gmail.com">lorenzoeulalio@gmail.com</a>
