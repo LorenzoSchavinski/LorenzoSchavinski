@@ -1,8 +1,8 @@
 <h1>Hi, I'm Lorenzo Souza</h1>
 <p>I'm a software developer from Porto Alegre, Brazil, and a recent Information Systems graduate from PUCRS. I like building things people can actually use, from Windows apps to mobile apps and the servers behind them.</p>
 <p>
-<img src="assets/linkedin.svg" width="16" height="16" align="center" alt=""> <a href="https://www.linkedin.com/in/lorenzo-souza-04638a244/">LinkedIn</a> &nbsp;&nbsp;&nbsp;
-<img src="assets/email.svg" width="16" height="16" align="center" alt=""> <a href="mailto:lorenzoeulalio@gmail.com">lorenzoeulalio@gmail.com</a>
+<img src="assets/icon-linkedin.svg" width="16" height="16" align="center" alt=""> <a href="https://www.linkedin.com/in/lorenzo-souza-04638a244/">LinkedIn</a> &nbsp;&nbsp;&nbsp;
+<img src="assets/icon-email.svg" width="16" height="16" align="center" alt=""> <a href="mailto:lorenzoeulalio@gmail.com">lorenzoeulalio@gmail.com</a>
 </p>
 <h2>Projects</h2>
 <table>
