@@ -10,21 +10,22 @@
 <td width="50%" valign="top">
 <h3><img src="assets/unfold-icon.png" width="28" align="center" alt=""> <a href="https://github.com/LorenzoSchavinski/unfold">Unfold</a></h3>
 <a href="https://github.com/LorenzoSchavinski/unfold"><img src="assets/unfold.gif" width="100%" alt="Unfold explains the word fork in a guide, then opens a second card for repository"></a>
-<p>Hold Alt over any word on Windows to get a definition or an explanation in context. Works in PDFs, browsers, chats and code editors, with offline dictionaries.</p>
+<p>Hold Alt over any word on Windows to look it up in offline dictionaries or get an AI-powered explanation in context. Works in PDFs, browsers, chats and code editors, with Claude, Codex or local models.</p>
 <p><b><a href="https://github.com/LorenzoSchavinski/unfold/releases/latest">Download the latest version</a></b></p>
-<p><code>C#</code> <code>.NET</code> <code>OCR</code></p>
+<p><code>C#</code> <code>.NET</code> <code>LLMs</code> <code>OCR</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><img src="assets/sonora-icon.png" width="28" align="center" alt=""> <a href="https://github.com/LorenzoSchavinski/Sonora">Sonora</a></h3>
 <a href="https://github.com/LorenzoSchavinski/Sonora"><img src="assets/sonora.png" width="100%" alt="Three Sonora screens: describing your taste, recommendations in chat and the song library"></a>
-<p>A music app you talk to. It checks every AI suggestion against real music catalogs, so it doesn't recommend made-up songs. My graduation thesis.</p>
-<p><b>In testing, all 285 recommended songs were found in real catalogs</b></p>
-<p><code>Python</code> <code>FastAPI</code> <code>Flutter</code></p>
+<p>A music app you talk to. It uses RAG to give the LLM real artist data, then looks up every song it suggests in real music catalogs before showing it. My graduation thesis.</p>
+<p><code>RAG</code> <code>LLMs</code> <code>Gemini</code> <code>Python</code> <code>FastAPI</code> <code>Flutter</code></p>
 </td>
 </tr>
 </table>
 <h2>What I work with</h2>
-<p><b>Desktop:</b> C#, .NET<br>
-<b>Backend:</b> Python, FastAPI, SQLAlchemy, SQLite<br>
-<b>Mobile:</b> Flutter, Dart<br>
-<b>Also:</b> TypeScript, Java, Git, GitHub Actions</p>
+<p><b>Languages:</b> Python, C#, Go, TypeScript, JavaScript, Dart, SQL, Kotlin, Swift<br>
+<b>AI:</b> RAG, LLM evals, structured outputs, LangChain, LangGraph, MCP, multi-agent orchestration, context engineering, Claude Code, Codex, Gemini<br>
+<b>Computer vision:</b> OpenCV, ONNX Runtime, YOLOv9, RapidOCR<br>
+<b>Backend:</b> FastAPI, .NET, EF Core, Dapper, Node.js<br>
+<b>Mobile:</b> Flutter, with native Kotlin and Swift<br>
+<b>Data and cloud:</b> PostgreSQL, MySQL, SQLite, Typesense, Docker, AWS, GitHub Actions</p>
